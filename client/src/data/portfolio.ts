@@ -56,4 +56,7 @@ const robinsonIndex = projects.findIndex((project) => project.slug === "robinson
 projects.splice(robinsonIndex + 1, 0, residualLandscapeProject);
 const posterInsertionIndex = projects.findIndex((project) => project.slug === "modular-design");
 projects.splice(posterInsertionIndex, 0, synesthesiePostersProject);
+const elevatedProjectOrder = ["pavillon-france-wuhan", "spatial-narration", "jardin-de-soie", "jiangnan"];
+const elevatedProjects = elevatedProjectOrder.map((slug) => projects.find((project) => project.slug === slug)).filter((project): project is Project => Boolean(project));
+projects.splice(3, 0, ...elevatedProjects);
 projects.forEach((project, index) => { project.id = String(index + 1).padStart(2, "0"); });
