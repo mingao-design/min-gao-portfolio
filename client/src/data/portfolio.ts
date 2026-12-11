@@ -18,10 +18,157 @@ export const pdfPageCount = originalPages.length - removedPdfPages.length;
 export const pdfPageNumber = (page: number) => page - removedPdfPages.filter((removed) => removed < page).length;
 
 export type Project = {
-  slug: string; id: string; category: Category; image: string; pages: number[]; groupWork?: boolean; featured?: boolean; evidence?: { src: string; label: string }[]; posterProject?: boolean;
+  slug: string; id: string; category: Category; image: string; pages: number[]; groupWork?: boolean; featured?: boolean; landscape?: boolean; imageContain?: boolean; evidence?: { src: string; label: string }[]; posterProject?: boolean;
   fr: { title: string; subtitle: string; summary: string; role: string; location: string; year: string; context: string; approach: string; outcome: string };
   en: { title: string; subtitle: string; summary: string; role: string; location: string; year: string; context: string; approach: string; outcome: string };
 };
+
+const portfolio2026Projects: Project[] = [
+  {
+    slug: "jardin-de-porcelaine", id: "01", category: "Spatial", image: asset("new-portfolio-2026/jardin-porcelaine-hero.jpg"), pages: [], featured: true, landscape: true,
+    evidence: [
+      { src: asset("new-portfolio-2026/jardin-porcelaine-01.jpg"), label: "Vue principale · Vitrine Arts de la Table" },
+      { src: asset("new-portfolio-2026/jardin-porcelaine-02.jpg"), label: "Étude volumétrique, cotations & élévation Rhino" },
+    ],
+    fr: {
+      title: "Jardin de Porcelaine",
+      subtitle: "Vitrine Arts de la Table & mise en scène",
+      summary: "Une vitrine théâtralisée en apesanteur où un mur végétal dense devient l’écrin d’un service en porcelaine bleue et blanche animé par un ruban de thé suspendu.",
+      role: "Scénographie vitrine · modélisation Rhino 3D · plans CAO",
+      location: "Paris, France",
+      year: "2026",
+      context: "Comment transformer une vitrine d’arts de la table en une scène narrative immédiatement lisible depuis la rue, sans alourdir la délicatesse des pièces en porcelaine ?",
+      approach: "Insérée dans une façade en travertin, la vitrine met en lévitation un service bleu et blanc devant un mur végétal dense. Un ruban de thé suspendu, un candélabre en laiton et un éclairage zénithal chaud orchestrent la profondeur, validée par une maquette argile cotée et des élévations filaires Rhino 3D.",
+      outcome: "Une scénographie retail de luxe qui associe poésie en apesanteur, précision technique des entraxes d’accrochage et dialogue sensible entre minéral, végétal et porcelaine.",
+    },
+    en: {
+      title: "Porcelain Garden",
+      subtitle: "Tableware window display & staging",
+      summary: "A weightless theatrical window display where a dense botanical wall frames a blue-and-white porcelain tea service animated by a suspended ribbon of tea.",
+      role: "Window scenography · Rhino 3D modelling · CAD drawings",
+      location: "Paris, France",
+      year: "2026",
+      context: "How can a luxury tableware window become an instantly legible narrative stage from the street without crowding the delicacy of the porcelain pieces?",
+      approach: "Set within a travertine stone facade, the window suspends a blue-and-white porcelain service against a lush vertical foliage wall. A flowing ribbon of tea, a brass candelabra and warm overhead lighting build depth, verified through a dimensioned clay model and Rhino 3D wireframe elevations.",
+      outcome: "A luxury retail window scenography combining poetic levitation, exact suspension engineering and a tactile dialogue among stone, foliage and porcelain.",
+    },
+  },
+  {
+    slug: "pavillon-bambou-soie", id: "02", category: "Spatial", image: asset("new-portfolio-2026/pavillon-bambou-hero.jpg"), pages: [], featured: true, landscape: true,
+    evidence: [
+      { src: asset("new-portfolio-2026/pavillon-bambou-01.jpg"), label: "Perspective galerie · Scénographie « 竹间风雅 »" },
+      { src: asset("new-portfolio-2026/pavillon-bambou-02.jpg"), label: "Vue 3D, plan technique & coupe transversale CAO" },
+    ],
+    fr: {
+      title: "Pavillon Bambou & Soie",
+      subtitle: "Scénographie d’exposition « 竹间风雅 »",
+      summary: "Une architecture éphémère au cœur d’une galerie muséale où panneaux vert céladon et paravents pivotants en soie illuminée guident vers un salon de médiation.",
+      role: "Scénographie d’exposition · mobilier · Rhino 3D & AutoCAD",
+      location: "Paris, France",
+      year: "2026",
+      context: "Comment inscrire une architecture éphémère à l’échelle d’une salle muséale pour structurer le regard, filtrer la lumière et inviter le visiteur à la rencontre ?",
+      approach: "Des panneaux vert céladon peints de feuillages de bambou encadrent une colonnade de paravents pivotants en soie illuminée. Le seuil s’organise autour d’un écran autonome, d’un miroir circulaire rétro-éclairé et de lanternes en laiton, prolongés par une table de médiation en chêne clair et des plans, coupes et ombres portées CAO.",
+      outcome: "Un pavillon muséal modulable qui conjugue écriture culturelle franco-chinoise, maîtrise technique des suspensions et hospitalité de l’espace d’exposition.",
+    },
+    en: {
+      title: "Bamboo & Silk Pavilion",
+      subtitle: "Exhibition scenography « 竹间风雅 »",
+      summary: "An ephemeral pavilion set within a museum gallery where celadon bamboo panels and pivoting illuminated silk screens open onto a mediation table.",
+      role: "Exhibition scenography · furniture · Rhino 3D & AutoCAD",
+      location: "Paris, France",
+      year: "2026",
+      context: "How can an ephemeral architectural structure inhabit a museum gallery to pace the gaze, filter light and invite quiet gathering?",
+      approach: "Celadon-green panels painted with bamboo foliage frame a colonnade of pivoting illuminated silk screens. The threshold is anchored by a freestanding screen, a backlit circular mirror and brass lanterns, opening onto a light-oak and brass mediation table developed with full CAD plans, cross-sections and shadow studies.",
+      outcome: "A modular museum pavilion uniting Franco-Chinese spatial poetics, technical precision in lighting and suspension, and welcoming exhibition hospitality.",
+    },
+  },
+  {
+    slug: "bibliotheque-paravent-ajoure", id: "03", category: "Spatial", image: asset("new-portfolio-2026/bibliotheque-paravent-hero.jpg"), pages: [], landscape: true,
+    evidence: [
+      { src: asset("new-portfolio-2026/bibliotheque-paravent-01.jpg"), label: "Perspective, élévations techniques & plan CAO" },
+    ],
+    fr: {
+      title: "Bibliothèque & Paravent Ajouré",
+      subtitle: "Architecture d’intérieur & menuiserie sur mesure",
+      summary: "Une paroi de rangement et d’exposition en chêne blond articulant un double vantail ajouré rétro-éclairé et des niches à lumière intégrée.",
+      role: "Architecture d’intérieur · menuiserie sur mesure · CAO & Rhino 3D",
+      location: "Paris, France",
+      year: "2026",
+      context: "Comment concevoir un meuble architectural mural qui associe capacité de rangement, mise en scène d’objets et diffusion lumineuse douce dans un intérieur domestique ?",
+      approach: "La composition symétrique en chêne clair s’organise autour d’un double vantail central au motif géométrique ajouré, rétro-éclairé en continu et relayé par les portes basses. L’étude combine élévation technique CAO, coupe horizontale et élévation volumétrique 3D Rhino.",
+      outcome: "Une menuiserie sur mesure qui transforme le mur en lanterne architecturale, mêlant précision d’ébénisterie, rythme lumineux et sérénité matérielle.",
+    },
+    en: {
+      title: "Library & Openwork Screen",
+      subtitle: "Interior architecture & bespoke joinery",
+      summary: "A full-height blond-oak storage and display wall pairing a backlit openwork double screen with recessed illuminated niches.",
+      role: "Interior architecture · bespoke joinery · CAD & Rhino 3D",
+      location: "Paris, France",
+      year: "2026",
+      context: "How can a built-in architectural wall unite storage capacity, curated object display and soft ambient illumination within a calm domestic interior?",
+      approach: "The balanced blond-oak elevation centres on a backlit geometric lattice double door echoed across the lower cabinetry, flanked by recessed display niches with concealed lighting. Technical documentation pairs CAD elevation, horizontal section plan and Rhino 3D massing.",
+      outcome: "A bespoke joinery piece that turns an interior wall into an architectural lantern, combining cabinetmaking precision with warm luminous calm.",
+    },
+  },
+  {
+    slug: "suite-interieure-bois-lin", id: "04", category: "Spatial", image: asset("new-portfolio-2026/suite-bois-lin-hero.jpg"), pages: [], landscape: true, imageContain: true,
+    evidence: [
+      { src: asset("new-portfolio-2026/suite-bois-lin-01.jpg"), label: "Maquette architecturale en coupe · Bois & Lin" },
+      { src: asset("new-portfolio-2026/suite-bois-lin-02.jpg"), label: "Perspective 3D, élévation filaire & plan d’aménagement CAO" },
+    ],
+    fr: {
+      title: "Suite Intérieure — Bois & Lin",
+      subtitle: "Architecture d’intérieur & écrin domestique",
+      summary: "Conçue comme une boîte architecturale en coupe, cette suite associe claustra vertical en bois clair, voilage filtrant et mobilier filant intégré.",
+      role: "Architecture d’intérieur · mobilier intégré · Rhino 3D & CAO",
+      location: "Paris, France",
+      year: "2026",
+      context: "Comment composer une chambre d’hôtel ou une suite domestique où l’enveloppe architecturale et le mobilier ne forment qu’un seul geste apaisé ?",
+      approach: "Le projet associe un claustra vertical central en bois clair, un voilage en lin filtrant les ombres végétales, des touches de laque anthracite et une banquette basse filante aux lignes asymétriques. Chaque proportion est vérifiée en coupe perspective, élévation filaire Rhino et plan d’aménagement CAO.",
+      outcome: "Un écrin hôtelier lumineux et silencieux qui met l’accent sur la lumière rasante, la continuité du mobilier intégré et la justesse des matières naturelles.",
+    },
+    en: {
+      title: "Interior Suite — Wood & Linen",
+      subtitle: "Interior architecture & domestic sanctuary",
+      summary: "Conceived as a sectional architectural box, this suite pairs a vertical light-wood claustra, sheer foliage-filtering linen and continuous built-in furniture.",
+      role: "Interior architecture · integrated furniture · Rhino 3D & CAD",
+      location: "Paris, France",
+      year: "2026",
+      context: "How can a hospitality or domestic suite merge architectural envelope and furniture into a single calm, coherent spatial gesture?",
+      approach: "A central vertical light-wood claustra, sheer linen curtain casting leaf shadows, anthracite lacquer accents and a continuous low bench shape a serene asymmetrical composition, documented through sectional model views, Rhino wireframe elevation and a CAD layout plan.",
+      outcome: "A quiet hospitality sanctuary shaped by grazing natural light, integrated millwork continuity and restrained natural materials.",
+    },
+  },
+  {
+    slug: "maison-gaite", id: "05", category: "Spatial", image: asset("new-portfolio-2026/maison-gaite-01.jpg"), pages: [], landscape: true, imageContain: true,
+    evidence: [
+      { src: asset("new-portfolio-2026/maison-gaite-01.jpg"), label: "1er étage · Plan masse coloré & relevé technique CAD" },
+      { src: asset("new-portfolio-2026/maison-gaite-02.jpg"), label: "Espace signature · La Salle de Repos, mobilier & gamme CMF" },
+    ],
+    fr: {
+      title: "Maison Gaîté",
+      subtitle: "Architecture d’intérieur · 1er étage, Paris",
+      summary: "Pensé tel un hôtel particulier parisien baigné de clarté, le premier étage relie salons feutrés, galerie vitrée, alcôves végétalisées et sanctuaire de repos.",
+      role: "Architecture d’intérieur · plan CAD · CMF & sélection mobilier",
+      location: "Paris, France",
+      year: "2026",
+      context: "Comment transformer un plateau parisien en un environnement de travail et de rencontre chaleureux qui conjugue lisibilité fonctionnelle et poésie domestique ?",
+      approach: "Le plan masse et le relevé technique CAD organisent six séquences — salon de direction, bureaux privés, salle du conseil, galerie vitrée, studio collaboratif et alcôves de repos — autour d’une gamme CMF en calcaire minéral, chêne blond et vert sauge. La salle de repos associe chêne blond, panneaux anthracites veloutés, niche minérale sculptée et sphère en rotin tressé.",
+      outcome: "Un projet complet d’architecture intérieure reliant implantation spatiale, sélection de pièces de mobilier patrimoniales et contemporaines, et atmosphère lumineuse apaisée.",
+    },
+    en: {
+      title: "Maison Gaîté",
+      subtitle: "Interior architecture · 1st floor, Paris",
+      summary: "Conceived like a sunlit Parisian hôtel particulier, the first floor weaves together quiet salons, a glazed gallery, planted alcoves and a serene rest sanctuary.",
+      role: "Interior architecture · CAD plan · CMF & furniture curation",
+      location: "Paris, France",
+      year: "2026",
+      context: "How can a Parisian floorplate be transformed into a warm workplace and gathering environment balancing spatial legibility with domestic calm?",
+      approach: "The rendered layout and CAD technical survey orchestrate six zones — executive salon, private offices, boardroom, glazed gallery, collaborative studio and rest alcoves — unified by a limestone, blond-oak and sage CMF palette. The signature Rest Room pairs blond oak, velvety anthracite panels, a sculpted mineral niche and a woven rattan pendant.",
+      outcome: "A cohesive interior architecture proposal integrating floorplate planning, curated vintage and contemporary furniture, and a poetic interplay of light and shadow.",
+    },
+  },
+];
 
 const residualLandscapeProject: Project = {
   slug:"paysage-residuel", id:"13", category:"Critical", image:originalPages[11], pages:[12,13],
@@ -66,4 +213,5 @@ const elevatedProjects = projects.filter((project) => elevatedProjectSet.has(pro
 for (const project of elevatedProjects) projects.splice(projects.indexOf(project), 1);
 const orderedElevatedProjects = elevatedProjectOrder.map((slug) => elevatedProjects.find((project) => project.slug === slug)).filter((project): project is Project => Boolean(project));
 projects.splice(3, 0, ...orderedElevatedProjects);
+projects.unshift(...portfolio2026Projects);
 projects.forEach((project, index) => { project.id = String(index + 1).padStart(2, "0"); });

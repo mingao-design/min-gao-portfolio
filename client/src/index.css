@@ -123,3 +123,17 @@
   .about-status dt { font-size:9px !important; }
   .about-status dd { font-size:12px !important; }
 }
+/* Landscape architectural boards & renders (2026 portfolio works). */
+.project-card--landscape .project-image { background:#f6f4ef; }
+.project-card--landscape .project-image img { aspect-ratio:16/10; object-fit:cover; }
+.project-card--landscape.project-card--contain .project-image img { aspect-ratio:16/10; object-fit:contain; }
+.index-grid .project-card--landscape:nth-child(5n) .project-image img { aspect-ratio:16/9; object-fit:contain; }
+.home-grid .project-card--landscape .project-image img { aspect-ratio:16/10; object-fit:cover; }
+.project-detail--landscape .detail-cover { max-width:1160px; }
+.project-detail--landscape .detail-cover img { width:min(100%,960px); background:#f6f4ef; }
+.page-evidence--landscape { grid-template-columns:1fr; max-width:1100px; gap:44px; }
+.page-evidence--landscape .evidence-plate img { background:#f6f4ef; }
+@media (max-width:640px) {
+  .index-grid .project-card--landscape:nth-child(5n) .project-image img { aspect-ratio:16/9; }
+  .page-evidence--landscape { gap:30px; }
+}

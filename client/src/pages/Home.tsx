@@ -11,7 +11,9 @@ const copy = {
 };
 
 export default function Home() {
-  const { language } = useLanguage(); const t = copy[language]; const featured = projects.filter((project) => project.featured).slice(0, 4);
+  const { language } = useLanguage(); const t = copy[language];
+  const featuredOrder = ["jardin-de-porcelaine", "jardin-de-soie", "silo-80000", "pavillon-bambou-soie"];
+  const featured = featuredOrder.map((slug) => projects.find((project) => project.slug === slug)).filter((project): project is (typeof projects)[number] => Boolean(project));
   return <main id="top">
     <section className="wall-hero">
       <div className="wall-hero-image" aria-hidden="true" style={{ backgroundImage: `url(${import.meta.env.BASE_URL}assets/min-gao-wall-light-hero.png)` }} /><div className="wall-hero-shade" aria-hidden="true" />
