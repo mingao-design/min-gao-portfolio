@@ -12,7 +12,7 @@ const copy = {
 
 export default function Home() {
   const { language } = useLanguage(); const t = copy[language];
-  const featuredOrder = ["jardin-de-porcelaine", "jardin-de-soie", "silo-80000", "pavillon-bambou-soie"];
+  const featuredOrder = ["jardin-de-porcelaine", "jiangnan", "silo-80000", "pavillon-bambou-soie"];
   const featured = featuredOrder.map((slug) => projects.find((project) => project.slug === slug)).filter((project): project is (typeof projects)[number] => Boolean(project));
   return <main id="top">
     <section className="wall-hero">
