@@ -194,6 +194,62 @@ export const projects: Project[] = [
   { slug:"pavillon-france-wuhan", id:"00", category:"Graphic", image:asset("new-portfolio/page-12.jpg"), pages:[], groupWork:true, evidence:[{src:asset("new-portfolio/page-12.jpg"),label:"Implantation, identité & signalétique"},{src:asset("new-portfolio/page-13.jpg"),label:"Parcours visiteurs & activation"}], fr:{ title:"Pavillon du Consulat général de France", subtitle:"Scénographie institutionnelle · identité & VM", summary:"Une scénographie événementielle conçue pour le CCTE Wuhan 2023, entre implantation, identité de marque et parcours visiteurs.", role:"Événementiel · scénographie · suivi de montage", location:"Wuhan, Chine", year:"2023", context:"Comment faire coexister plusieurs identités institutionnelles dans un pavillon lisible, accueillant et cohérent ?", approach:"Le projet traduit les plans CAD en implantation réelle, coordonne les modules partenaires et applique les chartes du Consulat, d’Explore France, de Campus France et de l’Alliance Française à travers bandeaux, signalétique et supports imprimés.", outcome:"Un dispositif spatial clair qui accompagne les flux, rend les partenaires visibles et construit une expérience institutionnelle unifiée." }, en:{ title:"French Consulate Pavilion", subtitle:"Institutional scenography · identity & visual merchandising", summary:"An event scenography designed for CCTE Wuhan 2023, connecting installation, brand identity and visitor journeys.", role:"Event production · scenography · installation supervision", location:"Wuhan, China", year:"2023", context:"How can several institutional identities coexist within a pavilion that is legible, welcoming and coherent?", approach:"The project translates CAD drawings into a built installation, coordinates partner modules and applies the visual guidelines of the Consulate, Explore France, Campus France and Alliance Française across banners, signage and printed material.", outcome:"A clear spatial device guiding flows, making partners visible and constructing a unified institutional experience." } },
   { slug:"spatial-narration", id:"08", category:"Graphic", image:projectImages.vm, pages:[], evidence:[{src:projectImages.vm,label:"Narration spatiale · page 01"},{src:asset("new-portfolio/page-14.jpg"),label:"Nóng Hó, Shanghai · page 02"}], fr:{ title:"Narration Spatiale", subtitle:"Visual merchandising à Shanghai", summary:"Une mise en espace éditoriale qui articule identité de marque, culture urbaine et séquence visuelle.", role:"Merchandising visuel · espace", location:"Shanghai, Chine", year:"2025", context:"Une identité de marque doit pouvoir s’inscrire dans un espace urbain vivant et localisé.", approach:"Le projet utilise la séquence des objets, l’échelle et les couleurs comme outils de narration spatiale.", outcome:"Une expérience de marque construite comme un parcours éditorial." }, en:{ title:"Spatial Narration", subtitle:"Visual merchandising in Shanghai", summary:"An editorial spatial setting bringing together brand identity, urban culture and visual sequence.", role:"Visual merchandising · space", location:"Shanghai, China", year:"2025", context:"A brand identity needs to inhabit a living, localised urban space.", approach:"The project uses object sequence, scale and colour as tools for spatial narration.", outcome:"A brand experience built as an editorial journey." } },
   { slug:"jiangnan", id:"12", category:"Product", image:projectImages.jiangnan, pages:[27], fr:{ title:"Jiangnan", subtitle:"Du patrimoine à l’objet", summary:"Une décoration de table qui traduit les motifs, structures et récits de l’architecture de Jiangnan.", role:"Objet · sémiotique · patrimoine", location:"Paris, France", year:"2026", context:"Comment faire vivre un imaginaire architectural dans un objet de table sans le figer en image ?", approach:"Le projet transcrit formes, seuils et motifs de l’architecture de Jiangnan en fonctions et signes.", outcome:"Un objet culturel contemporain qui active une mémoire par l’usage." }, en:{ title:"Jiangnan", subtitle:"From heritage to object", summary:"A table object translating motifs, structures and stories from Jiangnan architecture.", role:"Object · semiotics · heritage", location:"Paris, France", year:"2026", context:"How can architectural imagination live within a table object without being frozen as an image?", approach:"The project transcribes forms, thresholds and motifs from Jiangnan architecture into functions and signs.", outcome:"A contemporary cultural object activating memory through use." } },
+  {
+    slug: "cheng-yi", id: "13", category: "Product", image: asset("new-portfolio-2026/cheng-yi-hero.jpg"), pages: [], landscape: true,
+    evidence: [
+      { src: asset("new-portfolio-2026/cheng-yi-01.jpg"), label: "Collection de luminaires · plans cotés (mm), relevé architectural & gradation" },
+    ],
+    fr: {
+      title: "Cheng·Yi",
+      subtitle: "Design objet & lumière architecturale · Série de luminaires",
+      summary: "Une série de luminaires inspirée des ponts anciens et des avant-toits, reliant structure métallique noire, bois massif et trois seuils lumineux.",
+      role: "Design produit · plans techniques cotés · gradation tactile",
+      location: "Paris, France",
+      year: "2026",
+      context: "Comment traduire la silhouette des ponts anciens et des toitures traditionnelles en luminaires contemporains sans tomber dans le pastiche décoratif ?",
+      approach: "L’étude associe un relevé architectural des ponts et avant-toits à quatre élévations techniques cotées (en mm). Chaque lanterne marie une ossature métallique noire et un corps en bois massif diffusant une lumière chaude, modulée par commande tactile sur trois niveaux d’intensité.",
+      outcome: "Une collection de quatre modèles à l’échelle domestique et paysagère, mise en situation au seuil d’une galerie en cèdre entre gravier sombre, mousse et lueur apaisée.",
+    },
+    en: {
+      title: "Cheng·Yi",
+      subtitle: "Object design & architectural lighting · Luminaire series",
+      summary: "A luminaire series inspired by historic bridges and roof eaves, pairing a matte-black metal frame, solid wood and three warm light levels.",
+      role: "Product design · dimensioned CAD elevations · touch dimming",
+      location: "Paris, France",
+      year: "2026",
+      context: "How can the structural grace of historic bridges and traditional eaves be translated into contemporary lighting without falling into decorative pastiche?",
+      approach: "Grounded in an architectural survey of bridges and tiled roof ridges, the project develops dimensioned technical elevations (mm) for four luminaire models. Each lantern pairs a slim black metal structure with solid wood and a touch-dimming interface offering three warm lighting thresholds.",
+      outcome: "A refined collection of four luminaires suited to domestic interiors and threshold galleries, staged along a cedar veranda amidst dark gravel, moss and warm ambient light.",
+    },
+  },
+  {
+    slug: "modular-design", id: "14", category: "Product", image: asset("new-portfolio-2026/conception-modulaire-hero.jpg"), pages: [], landscape: true, imageContain: true,
+    evidence: [
+      { src: asset("new-portfolio-2026/conception-modulaire-01.jpg"), label: "Système évolutif en bois local · chêne massif à congés rayonnés" },
+    ],
+    fr: {
+      title: "Conception Modulaire",
+      subtitle: "Design mobilier & modularité · Mobilier architectural évolutif",
+      summary: "Un système de mobilier ouvert composé de cadres rayonnés en chêne massif local, reconfigurable en bibliothèque, assise basse ou cloison filtrante.",
+      role: "Design mobilier · scénographie modulaire · circularité",
+      location: "Paris, France",
+      year: "2026",
+      context: "Comment concevoir un mobilier architectural capable d’accompagner les changements d’échelle — de l’espace domestique à la scénographie d’exposition — sans devenir obsolète ?",
+      approach: "Le système repose sur un module unique en chêne massif local à congés rayonnés. Par empilement libre, basculement ou juxtaposition, les cadres standardisés composent tour à tour banc, console, rayonnage ou cloison ajourée à l’échelle humaine.",
+      outcome: "Une proposition minimaliste fondée sur la reconfiguration libre, la lisibilité constructive et la circularité du bois massif.",
+    },
+    en: {
+      title: "Conception Modulaire",
+      subtitle: "Furniture design & modularity · Evolving architectural furniture",
+      summary: "An open furniture system composed of rounded local solid-oak frames that reconfigure freely into a bookshelf, low bench, console or filtering partition.",
+      role: "Furniture design · modular scenography · circularity",
+      location: "Paris, France",
+      year: "2026",
+      context: "How can architectural furniture adapt effortlessly across scales — from domestic interiors to exhibition scenography — without becoming obsolete?",
+      approach: "Built around a single standardized frame in local solid oak with rounded inner fillets, the modules stack, tilt and align freely at human scale to form benches, consoles, shelving or light-filtering partitions.",
+      outcome: "A restrained, durable furniture architecture rooted in free reconfiguration, tactile oak joinery and circular longevity.",
+    },
+  },
 ];
 
 export const categories: Category[] = ["Spatial", "Critical", "Digital", "Graphic", "Product"];
@@ -202,7 +258,8 @@ const robinsonProject = projects.find((project) => project.slug === "robinson-al
 if (robinsonProject) robinsonProject.pages = [11];
 const robinsonIndex = projects.findIndex((project) => project.slug === "robinson-algorithm");
 projects.splice(robinsonIndex + 1, 0, residualLandscapeProject);
-projects.push(synesthesiePostersProject);
+const posterInsertionIndex = projects.findIndex((project) => project.slug === "cheng-yi");
+projects.splice(posterInsertionIndex, 0, synesthesiePostersProject);
 const elevatedProjectOrder = ["pavillon-france-wuhan", "spatial-narration", "jiangnan"];
 const elevatedProjectSet = new Set(elevatedProjectOrder);
 const elevatedProjects = projects.filter((project) => elevatedProjectSet.has(project.slug));
